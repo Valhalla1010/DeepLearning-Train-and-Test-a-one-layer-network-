@@ -4,19 +4,24 @@ This program will train and test a one layer network with multiple outputs to cl
 
 
 Mathematical background
+
 $$
-    s = Wx + b
-    p = SOFTMAX(s)
+s = Wx + b
+p = SOFTMAX(s)
 $$
-where the matrix W has size K x d, the vector b is K x 1 and SOFTMAX is defined as 
+
+where the matrix W has size K x d, the vector b is K x 1 and SOFTMAX is defined as
+
 $$    
-    SOFTMAX(s) = \fract{exp(s)}{(1)^T exp(s)}
+SOFTMAX(s) = \frac{exp(s)}{{1}^T exp(s)}
 $$
+
 The predicted class corresponds to the label with the highest probability:
 
 $$
-    (k)^∗ = \arg max_{(1≤k≤K)} \{p_{1}, . . . , p_{k}}  
+{k}^∗ = \arg max_{(1≤k≤K)} \{p_{1}, . . . , p_{k}}  
 $$
+
 a classification function
 
     -----     Wx        -----     z + b         -----    softmax(s)     -----
@@ -32,7 +37,7 @@ a classification function
 
 
 $$
-J(D, λ, W, b) = \fract{1}{|D|}  \sum_{(x,y)\in D}  \ell_{\text{cross}} (x, y, W, b) + \λ \sum_{i,j} W_(ij)^2
+J(D, \lambda, W, b) = \frac{1}{|D|}  \sum_{(x,y)\in D}  \ell_{\text{cross}} (x, y, W, b) + \lambda \sum_{i,j} W_{ij}^2
 $$
 
 
