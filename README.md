@@ -7,6 +7,9 @@ Mathematical background
 
 $$
 s = Wx + b
+$$
+
+$$
 p = SOFTMAX(s)
 $$
 
@@ -19,7 +22,7 @@ $$
 The predicted class corresponds to the label with the highest probability:
 
 $$
-{k}^∗ = \arg max_{(1≤k≤K)} \{p_{1}, . . . , p_{k}}  
+{k}^∗ = \arg max_{(1≤k≤K)}  {p_{1}, . . . , p_{k}}  
 $$
 
 a classification function
